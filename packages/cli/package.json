@@ -1,0 +1,18 @@
+{
+  "name": "@fflags/cli",
+  "version": "1.0.0",
+  "description": "CLI tool for fflags.com feature flag management",
+  "main": "dist/index.js",
+  "bin": {
+    "fflags": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["fflags", "cli", "feature-flags"],
+  "author": "",
+  "license": "ISC"
+}
