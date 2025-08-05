@@ -2,6 +2,7 @@
   "name": "@fflags/cli",
   "version": "1.0.0",
   "description": "CLI tool for fflags.com feature flag management",
+  "type": "module",
   "main": "dist/index.js",
   "bin": {
     "fflags": "dist/index.js"
@@ -10,9 +11,28 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "start": "node dist/index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:run": "vitest run"
   },
-  "keywords": ["fflags", "cli", "feature-flags"],
+  "keywords": [
+    "fflags",
+    "cli",
+    "feature-flags"
+  ],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "@types/react": "^19.1.9",
+    "@vitest/ui": "^3.2.4",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "ink": "^6.1.0",
+    "ink-text-input": "^6.0.0",
+    "react": "^19.1.1",
+    "zod": "^4.0.14"
+  }
 }
